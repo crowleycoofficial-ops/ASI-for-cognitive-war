@@ -1,3 +1,13 @@
+# Experimental cognitive systems dashboard
+
+This repository contains a React/TypeScript interface and simulation-related components associated with research on information ecosystems. The application is experimental; labels in the interface do not establish live deployment, operational capabilities or validated general intelligence. Review the source and configuration before use.
+
+François Mathieu · Lux Ferox Independent Research · [ORCID](https://orcid.org/0009-0008-9301-9793) · [Website](https://www.luxferox.eu/).
+
+No root license was identified during this audit; individual files may contain their own notices. The setup instructions below are retained from the original template.
+
+---
+
 <div align="center">
 <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 </div>
